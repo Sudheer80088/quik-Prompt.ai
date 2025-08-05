@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>✨ AI Prompt Optimizer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>✨ AI Prompt Optimizer</h1>
+      <p>Enter your prompt and get a clearer, more powerful version instantly.</p>
+    </header>
+
+    <main>
+      <form id="promptForm" class="prompt-form">
+        <label for="userPrompt">Your Prompt:</label>
+        <textarea id="userPrompt" name="userPrompt" rows="4" placeholder="E.g., write a story about a robot" required></textarea>
+        <button type="submit">Optimize Prompt</button>
+      </form>
+
+      <div id="results" class="results hidden">
+        <div class="original">
+          <h3>Original:</h3>
+          <p id="originalText"></p>
+        </div>
+        <div class="optimized">
+          <h3>Optimized:</h3>
+          <p id="optimizedText"></p>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <p>Makes prompts clearer, more specific, and AI-friendly.</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

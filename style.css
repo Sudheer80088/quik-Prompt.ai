@@ -1,0 +1,155 @@
+:root {
+  --primary-color: #3498db;
+  --primary-hover: #2980b9;
+  --bg-color: #f7f9fc;
+  --text-color: #333;
+  --header-color: #2c3e50;
+  --muted-text: #666;
+  --shadow-color: rgba(0, 0, 0, 0.1);
+  --border-color: #ddd;
+  --accent-bg: #f8f9fa;
+  --accent-border: #ecf0f1;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+  background: var(--bg-color);
+  color: var(--text-color);
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+header h1 {
+  color: var(--header-color);
+  font-size: 2.2rem;
+}
+
+header p {
+  color: var(--muted-text);
+  margin-top: 0.5rem;
+  font-size: 1rem;
+}
+
+.prompt-form {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px var(--shadow-color);
+}
+
+.prompt-form label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  color: var(--header-color);
+}
+
+.prompt-form textarea {
+  width: 100%;
+  padding: 0.9rem;
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  font-size: 1rem;
+  resize: vertical;
+  margin-bottom: 1rem;
+  font-family: inherit;
+}
+
+.prompt-form textarea:focus {
+  outline: none;
+  border-color: var(--primary-color);
+  box-shadow: 0 0 5px rgba(52, 152, 219, 0.2);
+}
+
+.prompt-form button {
+  padding: 0.8rem 1.6rem;
+  background: var(--primary-color);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.prompt-form button:hover {
+  background: var(--primary-hover);
+}
+
+.results {
+  margin-top: 2rem;
+  background: white;
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px var(--shadow-color);
+  animation: fadeIn 0.6s ease-in;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.results h3 {
+  color: var(--header-color);
+  margin-bottom: 0.5rem;
+  border-bottom: 2px solid var(--accent-border);
+  padding-bottom: 0.3rem;
+  font-size: 1.2rem;
+}
+
+.results p {
+  background: var(--accent-bg);
+  padding: 1rem;
+  border-left: 4px solid var(--primary-color);
+  font-style: normal;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  color: #444;
+}
+
+.hidden {
+  display: none !important;
+}
+
+footer {
+  text-align: center;
+  margin-top: 2rem;
+  color: #888;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 600px) {
+  .container {
+    padding: 1rem;
+  }
+
+  header h1 {
+    font-size: 1.8rem;
+  }
+
+  .prompt-form,
+  .results {
+    padding: 1rem;
+  }
+
+  .prompt-form button {
+    width: 100%;
+  }
+}
